@@ -1,0 +1,251 @@
+/* ─── ROOT ─── */
+.lp-root {
+    display: flex;
+    min-height: 100vh;
+    background: var(--bg);
+}
+
+/* ─── PANEL ─── */
+.lp-left {
+    width: 40%;
+    background: var(--bg);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.lp-left::after {
+    content: '';
+    position: absolute;
+    top: -20%;
+    right: -20%;
+    width: 60%;
+    height: 60%;
+    background: radial-gradient(circle, var(--primary-bg), transparent);
+    filter: blur(80px);
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.lp-back {
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-md);
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.lp-back:hover {
+    border-color: var(--primary-border);
+    color: #fff;
+}
+
+.lp-brand {
+    margin-bottom: 3rem;
+}
+
+.lp-logo {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.lp-brand h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: -0.025em;
+    margin-bottom: 0.5rem;
+}
+
+.lp-brand p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+}
+
+.lp-info-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.lp-info-card {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 1.25rem;
+    border-radius: var(--radius-lg);
+    transition: var(--transition);
+}
+
+.lp-info-card:hover {
+    border-color: var(--primary-border);
+    transform: translateX(8px);
+}
+
+.lp-info-val {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #fff;
+}
+
+.lp-info-lbl {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+}
+
+.lp-tagline {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: var(--text-muted);
+    border-left: 2px solid var(--primary);
+    padding-left: 1rem;
+}
+
+/* ─── RIGHT PANEL ─── */
+.lp-right {
+    flex: 1;
+    background: var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.lp-card {
+    width: 100%;
+    max-width: 440px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 3rem;
+    box-shadow: var(--shadow-xl);
+}
+
+.lp-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 0.5rem;
+}
+
+.lp-subtitle {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.lp-role-tabs {
+    display: flex;
+    gap: 0.5rem;
+    background: var(--bg);
+    padding: 0.4rem;
+    border-radius: var(--radius-md);
+    margin: 2rem 0;
+}
+
+.lp-role-tab {
+    flex: 1;
+    padding: 0.6rem;
+    border-radius: var(--radius-sm);
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-weight: 600;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.lp-tab-active {
+    background: var(--surface);
+    color: #fff;
+    box-shadow: var(--shadow-sm);
+}
+
+.lp-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.lp-field label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.lp-input-wrap {
+    position: relative;
+}
+
+.lp-input-icon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.5;
+}
+
+.lp-input-wrap input {
+    width: 100%;
+    padding: 0.75rem 1rem 0.75rem 2.75rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    color: #fff;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+.lp-input-wrap input:focus {
+    border-color: var(--primary);
+    outline: none;
+}
+
+.lp-submit {
+    width: 100%;
+    padding: 0.85rem;
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: var(--transition);
+    margin-top: 1rem;
+}
+
+.lp-submit:hover:not(:disabled) {
+    background: var(--primary-light);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 1024px) {
+    .lp-left {
+        width: 100%;
+        min-height: 40vh;
+    }
+
+    .lp-root {
+        flex-direction: column;
+    }
+}

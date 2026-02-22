@@ -1,0 +1,101 @@
+S.No,Name,Phone,Email,Status
+1,Acme Solutions,+919349086247,acmesolution@yahoo.com,Not Willing
+2,BrightPath Inc,+919810851760,brightpathin@yahoo.com,Willing
+3,CloudCore,+919563484135,cloudcore@outlook.com,Pending
+4,DataNest,+917292056303,datanest@tech.co,Not Willing
+5,EchoVault,+918540317019,echovault@company.com,Pending
+6,FlowBridge,+918808509573,flowbridge@gmail.com,Pending
+7,GoldStream,+918355424568,goldstream@tech.co,Willing
+8,HorizonTech,+918138101021,horizontech@yahoo.com,Willing
+9,InfoPulse,+919472766227,infopulse@company.com,Pending
+10,JetStream Labs,+917989517317,jetstreamlab@yahoo.com,Willing
+11,KineticEdge,+919189819268,kineticedge@yahoo.com,Pending
+12,LightSpeed Co,+919274194798,lightspeedco@corp.in,Pending
+13,MindForge,+919670287253,mindforge@gmail.com,Pending
+14,NextWave,+919176636365,nextwave@tech.co,Pending
+15,OmniVision,+917019854383,omnivision@hotmail.com,Pending
+16,PrimeAxis,+918925881974,primeaxis@hotmail.com,Not Willing
+17,QuantumLeap,+917676021099,quantumleap@corp.in,Willing
+18,RapidFire Inc,+918529761701,rapidfireinc@yahoo.com,Pending
+19,SkyVault,+918427301697,skyvault@hotmail.com,Pending
+20,TrueNorth,+917440434085,truenorth@hotmail.com,Willing
+21,UrbanLogic,+917813752230,urbanlogic@hotmail.com,Not Willing
+22,VistaCorp,+919431371148,vistacorp@company.com,Not Willing
+23,WebNova,+917459673787,webnova@gmail.com,Pending
+24,XcelTech,+917080250319,xceltech@outlook.com,Willing
+25,YieldMaster,+919230016716,yieldmaster@yahoo.com,Pending
+26,ZenithSoft,+919621374144,zenithsoft@hotmail.com,Pending
+27,AcuServe,+919110078752,acuserve@biz.io,Pending
+28,BluePath,+919013240531,bluepath@corp.in,Willing
+29,CrystalCore,+919147831412,crystalcore@corp.in,Willing
+30,DeltaForce,+917633350963,deltaforce@biz.io,Pending
+31,EclipseNet,+918173483257,eclipsenet@company.com,Not Willing
+32,FutureBase,+917854475834,futurebase@outlook.com,Not Willing
+33,GreenGrid,+918107174975,greengrid@company.com,Willing
+34,HighTide,+919215095851,hightide@outlook.com,Pending
+35,IrisSystems,+919958370908,irissystems@tech.co,Pending
+36,JunctionX,+919402233373,junctionx@corp.in,Willing
+37,KarmaTech,+917024563499,karmatech@outlook.com,Willing
+38,LunarBridge,+918324350836,lunarbridge@corp.in,Willing
+39,MetroSync,+919563841461,metrosync@biz.io,Willing
+40,NanoEdge,+918865552638,nanoedge@corp.in,Pending
+41,OceanBlue,+919565245250,oceanblue@tech.co,Not Willing
+42,PinnacleSoft,+917998830489,pinnaclesoft@company.com,Willing
+43,QuestDrive,+917747201070,questdrive@tech.co,Willing
+44,RootForce,+918335667615,rootforce@tech.co,Willing
+45,SolidPath,+919901366073,solidpath@outlook.com,Pending
+46,TerraSync,+919575500660,terrasync@biz.io,Willing
+47,UniCore,+919773847452,unicore@gmail.com,Pending
+48,VortexLab,+917459915250,vortexlab@hotmail.com,Willing
+49,WaveRider,+917970442050,waverider@tech.co,Pending
+50,XtremeData,+917084462626,xtremedata@biz.io,Pending
+51,YellowBrick,+918676985338,yellowbrick@corp.in,Pending
+52,ZettaCloud,+917715591952,zettacloud@hotmail.com,Willing
+53,AlphaSync,+918406629023,alphasync@corp.in,Pending
+54,BetaWave,+919132923375,betawave@company.com,Pending
+55,ClearPath,+918754124171,clearpath@company.com,Pending
+56,DynamicEdge,+918328951386,dynamicedge@corp.in,Pending
+57,EliteForge,+918634713641,eliteforge@hotmail.com,Willing
+58,FlareTech,+917692760608,flaretech@gmail.com,Willing
+59,GlobalPeak,+918379566196,globalpeak@biz.io,Not Willing
+60,HydraNet,+919293912913,hydranet@outlook.com,Pending
+61,ImpactBase,+917941486169,impactbase@hotmail.com,Pending
+62,JetCore,+919031213674,jetcore@corp.in,Willing
+63,KnoWave,+918686435642,knowave@biz.io,Pending
+64,LegacyTech,+919330486065,legacytech@company.com,Not Willing
+65,MagnumX,+919014078278,magnumx@yahoo.com,Not Willing
+66,NimbusCloud,+917882970019,nimbuscloud@outlook.com,Pending
+67,OptimaPrime,+917374324636,optimaprime@yahoo.com,Pending
+68,PulsarEdge,+919685050557,pulsaredge@hotmail.com,Not Willing
+69,QuickForge,+919097532165,quickforge@company.com,Pending
+70,ReactoBase,+918999342298,reactobase@company.com,Pending
+71,SentrySoft,+918537590179,sentrysoft@corp.in,Pending
+72,TitanPath,+918744725418,titanpath@hotmail.com,Pending
+73,UltraEdge,+918296780723,ultraedge@outlook.com,Not Willing
+74,ValueStream,+917127791383,valuestream@company.com,Pending
+75,WildernessAI,+918852317492,wildernessai@gmail.com,Not Willing
+76,XenithCore,+919613304408,xenithcore@hotmail.com,Pending
+77,YieldEdge,+919741141756,yieldedge@yahoo.com,Willing
+78,ZenCore,+919392901909,zencore@hotmail.com,Pending
+79,AquaFlow,+918947183265,aquaflow@hotmail.com,Not Willing
+80,BreakPoint,+918476673979,breakpoint@hotmail.com,Not Willing
+81,ChainBridge,+918645194865,chainbridge@company.com,Pending
+82,DialCore,+918290594821,dialcore@tech.co,Pending
+83,EonStream,+917247064293,eonstream@outlook.com,Pending
+84,FirmBase,+918822814872,firmbase@gmail.com,Willing
+85,GigaPulse,+917484548709,gigapulse@tech.co,Willing
+86,HarmoniX,+917392678400,harmonix@outlook.com,Pending
+87,InfinitePath,+919478132030,infinitepath@corp.in,Pending
+88,JoltSync,+917496784603,joltsync@hotmail.com,Pending
+89,KryptonBase,+918270870763,kryptonbase@corp.in,Pending
+90,LayerLogic,+917719693990,layerlogic@corp.in,Pending
+91,MomentumX,+918478220391,momentumx@outlook.com,Pending
+92,NexaFlow,+919089023430,nexaflow@corp.in,Pending
+93,OrbitalEdge,+918737610669,orbitaledge@gmail.com,Pending
+94,ParaPath,+918308106878,parapath@outlook.com,Pending
+95,QuadCore,+919037874366,quadcore@yahoo.com,Pending
+96,RingBridge,+917324570496,ringbridge@company.com,Willing
+97,SparkPoint,+918061172259,sparkpoint@biz.io,Willing
+98,ThunderSync,+917454424822,thundersync@gmail.com,Pending
+99,UniFlow,+917037612984,uniflow@outlook.com,Not Willing
+100,VaultEdge,+919652621357,vaultedge@tech.co,Willing

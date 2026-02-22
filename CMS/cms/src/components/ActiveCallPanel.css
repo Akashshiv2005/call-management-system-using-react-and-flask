@@ -1,0 +1,253 @@
+/* ─── OVERLAY ─── */
+.acp-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 6, 23, 0.7);
+    backdrop-filter: blur(var(--glass-blur));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9000;
+}
+
+/* ─── PANEL ─── */
+.acp-panel {
+    width: 400px;
+    background: var(--surface);
+    backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 2.5rem;
+    box-shadow: var(--shadow-xl);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    position: relative;
+    border: 1px solid var(--primary-border);
+}
+
+/* ─── TOP BAR ─── */
+.acp-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.acp-active-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.acp-live-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--success);
+}
+
+.acp-dot-on {
+    box-shadow: 0 0 10px var(--success);
+}
+
+.acp-live-badge {
+    font-size: 0.65rem;
+    font-weight: 800;
+    color: #fff;
+    background: var(--success);
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+/* ─── CALLER ─── */
+.acp-caller {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.25rem;
+}
+
+.acp-caller-avatar {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-sm);
+}
+
+.acp-caller-name {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #fff;
+}
+
+.acp-caller-phone {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* ─── TIMER ─── */
+.acp-timer {
+    text-align: center;
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #fff;
+    font-family: var(--font-mono);
+    letter-spacing: -0.05em;
+}
+
+.acp-timer-hold {
+    color: var(--warning);
+}
+
+.acp-timer-label {
+    text-align: center;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-top: -0.5rem;
+}
+
+/* ─── CONTROLS ─── */
+.acp-controls {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.75rem;
+}
+
+.acp-ctrl-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 0.5rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text-secondary);
+    font-size: 0.65rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.acp-ctrl-btn:hover {
+    background: var(--surface-2);
+    border-color: var(--primary-border);
+    color: #fff;
+}
+
+.acp-ctrl-active {
+    background: var(--primary) !important;
+    border-color: var(--primary) !important;
+    color: #fff !important;
+    box-shadow: var(--shadow-sm);
+}
+
+.acp-ctrl-icon {
+    font-size: 1.25rem;
+}
+
+/* ─── END CALL ─── */
+.acp-end-btn {
+    width: 100%;
+    padding: 1rem;
+    border-radius: var(--radius-lg);
+    border: none;
+    background: var(--danger);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: var(--transition);
+    box-shadow: 0 8px 20px rgba(239, 68, 68, 0.2);
+}
+
+.acp-end-btn:hover {
+    background: var(--danger-light);
+    transform: translateY(-2px);
+}
+
+/* ─── SELECTS ─── */
+.acp-selects {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.acp-select-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.acp-select-group label {
+    font-size: 0.65rem;
+    font-weight: 800;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.acp-select-group select {
+    padding: 0.75rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: #fff;
+    font-size: 0.85rem;
+    outline: none;
+    transition: var(--transition);
+}
+
+.acp-select-group select:focus {
+    border-color: var(--primary);
+}
+
+/* ─── NOTES ─── */
+.acp-notes-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.acp-notes-label {
+    font-size: 0.65rem;
+    font-weight: 800;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.acp-notes {
+    width: 100%;
+    padding: 1rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: #fff;
+    font-size: 0.85rem;
+    font-family: inherit;
+    resize: none;
+    outline: none;
+    box-sizing: border-box;
+    transition: var(--transition);
+}
+
+.acp-notes:focus {
+    border-color: var(--primary);
+}
